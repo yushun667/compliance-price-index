@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://yushun667.github.io/compliance-price-index/sitemap.xml
