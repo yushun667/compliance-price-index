@@ -1,7 +1,7 @@
 {
   "meta": {
     "说明": "合规软件与免费工具比价。价格与功能均来自厂商公开页面，附核对日期。",
-    "核对基准日": "2026-12-06"
+    "核对基准日": "2026-12-07"
   },
   "tools": [
     {
@@ -328,6 +328,97 @@
       "url": "https://appsubmit.ai/pricing",
       "source_type": "一手",
       "verified_at": "2026-12-06"
+    },
+    {
+      "id": "gramta",
+      "name": "Gramta EPR 费率库",
+      "category": "EPR 费率数据库",
+      "price": "免费查阅",
+      "unit": "免费",
+      "free_tier": "费率与来源公开",
+      "scope": "按国家收录 EPR 计划与政府费率，意大利 75 条费率记录（2026-08-24 更新），每条保留官方费率原文与生效期",
+      "tiers": "未核实",
+      "url": "https://gramta.com/resources/epr-fees/italy",
+      "source_type": "一手",
+      "verified_at": "2026-12-07"
+    },
+    {
+      "id": "lovat",
+      "name": "Lovat",
+      "category": "EPR 注册与申报服务",
+      "price": "未公开",
+      "unit": "未核实",
+      "free_tier": "无",
+      "scope": "多国 EPR 注册与持续申报；已被多方作为联盟链接推荐，说明存在推荐佣金计划",
+      "tiers": "未核实",
+      "url": "https://sellerguardrails.com/packaging-epr/epr-envases-francia-citeo",
+      "source_type": "二手",
+      "verified_at": "2026-12-07"
+    },
+    {
+      "id": "shippeu-network",
+      "name": "Shippeu 国家站网络（epritalia / eprspain 等）",
+      "category": "EPR 国别服务",
+      "price": "未公开",
+      "unit": "未核实",
+      "free_tier": "公开指引免费",
+      "scope": "同一平台运营多个国家站，按国提供 EPR 范围复核与代办服务",
+      "tiers": "未核实",
+      "url": "https://epritalia.com/",
+      "source_type": "一手",
+      "verified_at": "2026-12-07"
+    },
+    {
+      "id": "packdeclare",
+      "name": "Pack Declare",
+      "category": "EPR 数据自动化",
+      "price": "未公开",
+      "unit": "未核实",
+      "free_tier": "公开指南免费",
+      "scope": "把订单量映射到包装物料清单，自动生成各国申报数据；另有多国 EPR 策略指南",
+      "tiers": "未核实",
+      "url": "https://packdeclare.com/blog/conai-italy-ecommerce",
+      "source_type": "一手",
+      "verified_at": "2026-12-07"
+    },
+    {
+      "id": "complymarket",
+      "name": "ComplyMarket",
+      "category": "EPR 费率与规则",
+      "price": "免费文章",
+      "unit": "免费",
+      "free_tier": "公开",
+      "scope": "按国整理 EPR 费率、注册要求与罚则，含意大利、波兰等",
+      "tiers": "厂商另售合规服务",
+      "url": "https://complymarket.com/en/blogs/italy-packaging-epr",
+      "source_type": "一手",
+      "verified_at": "2026-12-07"
+    },
+    {
+      "id": "regsurance",
+      "name": "RegSurance",
+      "category": "EPR 合规支持",
+      "price": "未公开",
+      "unit": "未核实",
+      "free_tier": "公开指南",
+      "scope": "多国 EPR 与 PPWR 合规支持，含波兰 BDO 注册准备、年度申报与回收义务复核",
+      "tiers": "未核实",
+      "url": "https://regsurance.com/poland-epr",
+      "source_type": "一手",
+      "verified_at": "2026-12-07"
+    },
+    {
+      "id": "assuro",
+      "name": "Assuro",
+      "category": "EPR 追踪（Shopify）",
+      "price": "未公开",
+      "unit": "未核实",
+      "free_tier": "公开指南",
+      "scope": "连接 Shopify，标记未登记的国家与申报期限；不代为注册或申报",
+      "tiers": "未核实",
+      "url": "https://assuro.io/blog/epr-spain-ecoembes",
+      "source_type": "一手",
+      "verified_at": "2026-12-07"
     }
   ]
 }

@@ -1,7 +1,7 @@
 {
   "meta": {
     "说明": "出海合规服务报价数据库。每条含来源 URL、来源类型（一手=厂商官网价目表；二手=第三方文章）、核对日期。价格以厂商最终报价为准，本库不构成法律或税务建议。",
-    "核对基准日": "2026-12-06",
+    "核对基准日": "2026-12-07",
     "币种": "EUR/USD/GBP/CNY/BRL/IDR/SAR/CZK"
   },
   "offers": [
@@ -17,7 +17,7 @@
       "excludes": "玩具、电子、化妆品、儿童用品等受专门立法管辖的产品需单独评估报价",
       "source_url": "https://eugpsr.de/en/pricing",
       "source_type": "一手",
-      "verified_at": "2026-12-06"
+      "verified_at": "2026-12-07"
     },
     {
       "id": "gpsr-rp-eugpsr-eu",
@@ -129,7 +129,7 @@
       "excludes": "不含实验室测试",
       "source_url": "https://eugpsr.de/en/gpsr-compliance-services",
       "source_type": "一手",
-      "verified_at": "2026-12-06"
+      "verified_at": "2026-12-07"
     },
     {
       "id": "epr-euukcompliance",
@@ -424,6 +424,90 @@
       "source_url": "https://schmidt-export.com/eac-certification/eac-certificate",
       "source_type": "一手",
       "verified_at": "2026-12-06"
+    },
+    {
+      "id": "epr-fr-mandataire",
+      "service": "法国 EPR 授权代表（mandataire）",
+      "market": "法国",
+      "provider": "市场行情（跨信通）",
+      "price": "约 800–1,400 元",
+      "unit": "每年",
+      "billing": "年费",
+      "includes": "法国境内授权代表",
+      "excludes": "生态贡献费另计；自 2026-07-10 起境外生产者强制要求",
+      "source_url": "https://www.kuaxintong.com/",
+      "source_type": "二手",
+      "verified_at": "2026-12-07"
+    },
+    {
+      "id": "epr-fr-citeo-flat",
+      "service": "法国 Citeo 生态贡献费（小卖家定额）",
+      "market": "法国",
+      "provider": "Citeo",
+      "price": "€110",
+      "unit": "每年（年包装投放量不超过 10,000 CSU）",
+      "billing": "年费",
+      "includes": "统一固定费率",
+      "excludes": "超过门槛按材质与重量计价；授权代表费另计",
+      "source_url": "https://www.kuaxintong.com/",
+      "source_type": "二手",
+      "verified_at": "2026-12-07"
+    },
+    {
+      "id": "epr-es-eprspain",
+      "service": "西班牙 EPR 注册与年度申报",
+      "market": "西班牙",
+      "provider": "EPRSpain",
+      "price": "€300 一次性 + €299/年",
+      "unit": "首年设置费 + 年费",
+      "billing": "混合",
+      "includes": "生产者登记档案准备、义务与适用流梳理、登记机构签发文件转交、平台提交指引、年度申报",
+      "excludes": "计划（scheme）费用另计；是否登记由登记机构独立决定",
+      "source_url": "https://eprspain.com/en/services/producer-registry",
+      "source_type": "一手",
+      "verified_at": "2026-12-07"
+    },
+    {
+      "id": "epr-pl-bdo",
+      "service": "波兰 BDO 注册与年度费",
+      "market": "波兰",
+      "provider": "BDO（官方）",
+      "price": "PLN 200（微型企业）/ PLN 800（其他）",
+      "unit": "每年",
+      "billing": "官方收费",
+      "includes": "注册与年度费",
+      "excludes": "回收组织费用与法定产品费另计",
+      "source_url": "https://complymarket.com/en/blogs/poland-packaging-epr",
+      "source_type": "二手",
+      "verified_at": "2026-12-07"
+    },
+    {
+      "id": "epr-it-conai-cac",
+      "service": "意大利 CONAI 环境贡献费（CAC）",
+      "market": "意大利",
+      "provider": "CONAI（官方）",
+      "price": "€5–€922",
+      "unit": "每吨，按材质",
+      "billing": "按投放量",
+      "includes": "按材质与可回收性计价；CAC 发票加 22% VAT",
+      "excludes": "会员费另计（不属 VAT 范围）；2026 年内费率于 7 月 1 日与 10 月 1 日上调",
+      "source_url": "https://complymarket.com/en/blogs/italy-packaging-epr",
+      "source_type": "二手",
+      "verified_at": "2026-12-07"
+    },
+    {
+      "id": "epr-es-genci",
+      "service": "西班牙商业与工业包装 EPR",
+      "market": "西班牙",
+      "provider": "GENCI",
+      "price": "木托盘 €15–17/吨；纸 €17–40/吨；硬塑料 €210–250/吨",
+      "unit": "按吨",
+      "billing": "按投放量",
+      "includes": "无会员费",
+      "excludes": "每年最低 €100",
+      "source_url": "https://sellerguardrails.com/packaging-epr/epr-envases-espana-rap",
+      "source_type": "二手",
+      "verified_at": "2026-12-07"
     }
   ]
 }

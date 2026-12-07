@@ -174,8 +174,9 @@ def main():
     offers = json.load(open(os.path.join(ROOT, "data", "offers.json"), encoding="utf-8"))["offers"]
     tools = json.load(open(os.path.join(ROOT, "data", "tools.json"), encoding="utf-8"))["tools"]
     rules = json.load(open(os.path.join(ROOT, "data", "rules.json"), encoding="utf-8"))["rules"]
+    countries = json.load(open(os.path.join(ROOT, "data", "epr_countries.json"), encoding="utf-8"))["countries"]
 
-    for name in ("offers", "tools", "rules"):
+    for name in ("offers", "tools", "rules", "epr_countries"):
         src = os.path.join(ROOT, "data", name + ".json")
         write("data/%s.json" % name, open(src, encoding="utf-8").read())
 
@@ -230,6 +231,13 @@ def main():
                      "涉及责任人、授权代表、税务代表、持证申请人、认可实验室测试报告、认证机构发证的环节，境外企业无法自行完成。本站只整理流程与材料信息，不提供代办。"))
         faqs.append(("规则会变吗？",
                      "会，而且变得很快。每个分类页的规则要点都标注了来源日期与本站核对日期，引用前请核对主管机构最新版本。"))
+        if t["key"] == "epr" and countries:
+            parts.append("<h2>分国别明细（%d 国）</h2>" % len(countries))
+            parts.append('<div class="grid">' + "".join(
+                '<div class="card"><h3><a href="%s/epr/%s/">%s EPR</a></h3><p class="lead">%s</p>'
+                '<p><span class="tag">%d 条代理报价</span></p></div>'
+                % (BASE, c["slug"], esc(c["name_cn"]), esc(c["registry"]), len(c.get("agency_quotes", [])))
+                for c in countries) + "</div>")
         fb, ld = faq_block(faqs)
         parts.append("<h2>常见问题</h2>" + fb)
         parts.append('<p class="note">本页信息不构成法律、税务或合规建议。报价以厂商最终报价为准，规则以主管机构最新文本为准。</p>')
@@ -237,6 +245,43 @@ def main():
             "%s · 报价与规则（%s）" % (t["title"], t["en"]),
             "%s：%d 条已核实报价与 %d 条规则要点，逐条附来源与核对日期。" % (t["intro"][:60], len(rel), len(rel_rules)),
             "".join(parts), "%s/%s/" % (BASE, t["key"]), [ld]))
+
+    for c in countries:
+        parts = ['<h1>%s EPR（%s）</h1>' % (esc(c["name_cn"]), esc(c["name_en"])),
+                 '<p class="lead">注册机构：%s · <a href="%s" rel="nofollow noopener" target="_blank">官方入口</a> · <a href="%s/epr/">返回 EPR 总览</a></p>'
+                 % (esc(c["registry"]), esc(c["registry_url"]), BASE)]
+
+        def sec(title, items):
+            if not items:
+                return ""
+            return "<h2>%s</h2><ul>%s</ul>" % (title, "".join("<li>%s</li>" % esc(x) for x in items))
+
+        parts.append(sec("触发条件", [c["trigger"]]))
+        parts.append(sec("是否需要授权代表", [c["authorized_rep"]]))
+        parts.append(sec("官方费用", c.get("official_fees", [])))
+        parts.append(sec("计划（scheme）费用", c.get("scheme_fees", [])))
+        parts.append(sec("标签要求", c.get("labelling", [])))
+        parts.append(sec("申报期限", c.get("deadlines", [])))
+        parts.append(sec("罚则", c.get("penalties", [])))
+        parts.append(sec("需要注意", c.get("notes", [])))
+        if c.get("agency_quotes"):
+            rows = "".join(
+                '<tr><td><b>%s</b></td><td class="price">%s</td><td>%s</td>'
+                '<td>%s<br><a class="src" href="%s" rel="nofollow noopener" target="_blank">来源</a> · 核对 %s</td></tr>'
+                % (esc(q["provider"]), esc(q["price"]), esc(q["unit"]), source_tag(q["source_type"]),
+                   esc(q["source_url"]), esc(q["verified_at"]))
+                for q in c["agency_quotes"])
+            parts.append("<h2>已核实的代理报价</h2><table><thead><tr><th>服务商</th><th>报价</th>"
+                         "<th>计价单位</th><th>来源与核对日期</th></tr></thead><tbody>%s</tbody></table>" % rows)
+        srcs = "".join('<li><a href="%s" rel="nofollow noopener" target="_blank">%s</a>（来源日期 %s）</li>'
+                       % (esc(s["url"]), esc(s["url"]), esc(s["date"])) for s in c.get("sources", []))
+        parts.append('<h2>来源</h2><ul>%s</ul><p class="src">本站核对日期：%s</p>' % (srcs, esc(c["verified_at"])))
+        parts.append('<p class="note">本页为信息整理，不构成法律建议。EPR 规则与费率变动频繁，请以主管机构与生态组织最新公布为准。</p>')
+        write("epr/%s/index.html" % c["slug"], page(
+            "%s EPR 注册：费用、授权代表、标签与期限" % c["name_cn"],
+            "%s EPR：注册机构 %s，含官方费用、计划费用、授权代表要求、标签与申报期限、罚则与已核实代理报价，附来源与核对日期。"
+            % (c["name_cn"], c["registry"]),
+            "".join(parts), "%s/epr/%s/" % (BASE, c["slug"])))
 
     idx = ["<h1>规则库</h1>", '<p class="lead">法规与平台规则要点，每条附官方或权威来源、来源日期与本站核对日期。</p>']
     for t in TOPICS:
@@ -310,6 +355,7 @@ def main():
     urls = [BASE + "/"] + ["%s/%s/" % (BASE, t["key"]) for t in TOPICS]
     urls += [BASE + "/rules/", BASE + "/software/", BASE + "/offers/"]
     urls += ["%s/rules/%s/" % (BASE, r["slug"]) for r in rules]
+    urls += ["%s/epr/%s/" % (BASE, c["slug"]) for c in countries]
     sm = ['<?xml version="1.0" encoding="UTF-8"?>',
           '<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">']
     for u in urls:
