@@ -1,7 +1,7 @@
 {
   "meta": {
     "说明": "出海合规服务报价数据库。每条含来源 URL、来源类型（一手=厂商官网价目表；二手=第三方文章）、核对日期。价格以厂商最终报价为准，本库不构成法律或税务建议。",
-    "核对基准日": "2026-12-07",
+    "核对基准日": "2026-12-08",
     "币种": "EUR/USD/GBP/CNY/BRL/IDR/SAR/CZK"
   },
   "offers": [
@@ -508,6 +508,132 @@
       "source_url": "https://sellerguardrails.com/packaging-epr/epr-envases-espana-rap",
       "source_type": "二手",
       "verified_at": "2026-12-07"
+    },
+    {
+      "id": "epr-euuk-per-country",
+      "service": "EPR 注册与申报（分国别）",
+      "market": "欧盟多国",
+      "provider": "EUUK Compliance",
+      "price": "德国 €390 / 法国 €390 / 意大利 €390 / 波兰 €490 / 西班牙 €590",
+      "unit": "每年每国每类别；每国另加 €150 设置费",
+      "billing": "年费 + 设置费",
+      "includes": "注册、申报、授权代表安排（法律要求时）；同国两个类别 9 折、三个类别 85 折",
+      "excludes": "回收计划费用按成本转付，不加价；未在价目表上的国家需另行报价",
+      "source_url": "https://www.euukcompliance.com/epr-registration-cost-amazon-sellers",
+      "source_type": "一手",
+      "verified_at": "2026-12-08"
+    },
+    {
+      "id": "epr-nl-amazon-starter",
+      "service": "荷兰 EPR 注册与申报",
+      "market": "荷兰",
+      "provider": "EPR Netherlands",
+      "price": "€399 首年 + €299 年续",
+      "unit": "Amazon Starter 档",
+      "billing": "年费",
+      "includes": "单一法律实体、仅包装、仅通过亚马逊 EU 站点销售、年包装不超过 500 kg",
+      "excludes": "押金包装、一次性塑料包装、历史期间补报均不在范围内；bol.com 卖家另行评估",
+      "source_url": "https://eprnetherlands.com/en/pricing",
+      "source_type": "一手",
+      "verified_at": "2026-12-08"
+    },
+    {
+      "id": "epr-be-amazon-starter",
+      "service": "比利时 EPR 注册与申报",
+      "market": "比利时",
+      "provider": "EPR Belgium",
+      "price": "€399 首年 + €299 年续",
+      "unit": "Amazon Starter 档",
+      "billing": "年费",
+      "includes": "单一法律实体、仅包装、仅通过亚马逊 EU 站点销售、年包装不超过 500 kg",
+      "excludes": "历史期间补报不在范围内；资格与最终范围需书面确认",
+      "source_url": "https://eprbelgium.com/en/pricing",
+      "source_type": "一手",
+      "verified_at": "2026-12-08"
+    },
+    {
+      "id": "epr-at-amazon-starter",
+      "service": "奥地利 EPR 注册与申报",
+      "market": "奥地利",
+      "provider": "EPR Austria",
+      "price": "€399 首年 + €299 年续",
+      "unit": "Amazon Starter 档",
+      "billing": "年费",
+      "includes": "仅包装、家用包装预计不超过 1,500 kg/年、年包装不超过 500 kg",
+      "excludes": "历史期间补报不在范围内；回收体系许可费用另计",
+      "source_url": "https://epraustria.com/en/pricing",
+      "source_type": "一手",
+      "verified_at": "2026-12-08"
+    },
+    {
+      "id": "epr-cz-eldris",
+      "service": "捷克 EPR 注册",
+      "market": "捷克",
+      "provider": "Eldris",
+      "price": "$445 起",
+      "unit": "每年每项注册",
+      "billing": "年费",
+      "includes": "年度申报、授权代表（法律要求时）",
+      "excludes": "葡萄牙包装的代表费按成本转付",
+      "source_url": "https://epr.eldris.ai/epr-registration-czech-republic",
+      "source_type": "一手",
+      "verified_at": "2026-12-08"
+    },
+    {
+      "id": "epr-at-ara-rates",
+      "service": "奥地利 ARA 回收体系费率",
+      "market": "奥地利",
+      "provider": "ARA（Altstoff Recycling Austria）",
+      "price": "家用纸包装 €0.208/kg；家用塑料包装 €1.040/kg；最低费 €90/年",
+      "unit": "按公斤；最低费为全公司下限",
+      "billing": "按投放量",
+      "includes": "回收与再生体系费用",
+      "excludes": "不含 VAT；其他认可机构费率不同；一次性塑料附加费与饮料押金另计",
+      "source_url": "https://complymarket.com/en/blogs/austria-packaging-epr-fees",
+      "source_type": "二手",
+      "verified_at": "2026-12-08"
+    },
+    {
+      "id": "epr-be-fostplus-rates",
+      "service": "比利时 Fost Plus 费率",
+      "market": "比利时",
+      "provider": "Fost Plus",
+      "price": "玻璃 €0.1052/kg；纸与纸板 €0.1503/kg；钢 €0.1864/kg",
+      "unit": "按公斤（不含 VAT）",
+      "billing": "按投放量",
+      "includes": "家用包装回收体系费用",
+      "excludes": "商业与工业包装走 Valipac；一次性塑料垃圾税另计",
+      "source_url": "https://complymarket.com/en/blogs/belgium-packaging-epr",
+      "source_type": "二手",
+      "verified_at": "2026-12-08"
+    },
+    {
+      "id": "epr-se-npa-rates",
+      "service": "瑞典 NPA 费率",
+      "market": "瑞典",
+      "provider": "NPA（Näringslivets Producentansvar）",
+      "price": "玻璃 2.80 SEK/kg；纸 6.67–9.65；硬塑料 13.40–19.56；铝 12.59",
+      "unit": "按公斤",
+      "billing": "按投放量",
+      "includes": "家用包装回收体系费用",
+      "excludes": "另有 1,250 SEK/年的监管费（低于 1 吨可豁免）",
+      "source_url": "https://gramta.com/articles/epr-sweden",
+      "source_type": "二手",
+      "verified_at": "2026-12-08"
+    },
+    {
+      "id": "epr-cz-ekokom",
+      "service": "捷克 EKO-KOM 集体合规费用",
+      "market": "捷克",
+      "provider": "EKO-KOM",
+      "price": "年费 CZK 1,600（不含 VAT）+ 按重量季度费用",
+      "unit": "年费 + 按吨",
+      "billing": "混合",
+      "includes": "集体合规体系费用",
+      "excludes": "硬塑料作为销售包装 CZK 15,839/吨，作为运输或工业包装仅 CZK 830/吨；法定登记费另计",
+      "source_url": "https://www.bin2green.com/?p=8710",
+      "source_type": "一手",
+      "verified_at": "2026-12-08"
     }
   ]
 }

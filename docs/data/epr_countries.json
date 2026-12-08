@@ -1,7 +1,7 @@
 {
   "meta": {
     "说明": "欧盟 EPR 分国别数据库。每个国家含：注册机构、触发条件、是否需授权代表、官方费用、计划费用、标签要求、申报期限、罚则与已核实的代理报价。均附来源与核对日期。不构成法律建议。",
-    "核对基准日": "2026-12-07"
+    "核对基准日": "2026-12-08"
   },
   "countries": [
     {
@@ -17,20 +17,57 @@
         "WEEE 官费：注册 €11.50/类；季度管理 €43.90；担保审核 €12.30/类；代表审核 €49.70",
         "破产担保 €200–€250"
       ],
-      "scheme_fees": ["双元系统（dual system）约 €80–€300/年（200kg 量级）"],
-      "labelling": ["包装须按德国包装法标注材料标识"],
-      "deadlines": ["2026-11-12：已注册企业补加授权代表的截止日"],
-      "penalties": ["未注册销售电子电器产品最高 €100,000（ElektroG）", "GPSR 一般违规上限 €10,000，未对危险产品采取纠正措施可达 €100,000"],
-      "agency_quotes": [
-        {"provider": "EPR Germany Rep", "price": "€149", "unit": "授权代表", "source_url": "https://eprgermanyrep.com/lucid-registration/", "source_type": "一手", "verified_at": "2026-12-06"},
-        {"provider": "Eldris", "price": "包装 £185 / WEEE £600 / 电池 £355", "unit": "每年", "source_url": "https://epr.eldris.ai/", "source_type": "一手", "verified_at": "2026-12-06"}
+      "scheme_fees": [
+        "双元系统（dual system）约 €80–€300/年（200kg 量级）"
       ],
-      "notes": ["LUCID 注册必须由企业本人操作，不可代办。"],
+      "labelling": [
+        "包装须按德国包装法标注材料标识"
+      ],
+      "deadlines": [
+        "2026-11-12：已注册企业补加授权代表的截止日"
+      ],
+      "penalties": [
+        "未注册销售电子电器产品最高 €100,000（ElektroG）",
+        "GPSR 一般违规上限 €10,000，未对危险产品采取纠正措施可达 €100,000"
+      ],
+      "agency_quotes": [
+        {
+          "provider": "EPR Germany Rep",
+          "price": "€149",
+          "unit": "授权代表",
+          "source_url": "https://eprgermanyrep.com/lucid-registration/",
+          "source_type": "一手",
+          "verified_at": "2026-12-06"
+        },
+        {
+          "provider": "Eldris",
+          "price": "包装 £185 / WEEE £600 / 电池 £355",
+          "unit": "每年",
+          "source_url": "https://epr.eldris.ai/",
+          "source_type": "一手",
+          "verified_at": "2026-12-06"
+        }
+      ],
+      "notes": [
+        "LUCID 注册必须由企业本人操作，不可代办。"
+      ],
       "sources": [
-        {"url": "https://www.verpackungsregister.org/en/", "date": "2026"},
-        {"url": "https://eprgermanyrep.com/lucid-registration/", "date": "2026-11-06"},
-        {"url": "https://rysagency.com/blog/e-commerce/ppwr-online-selling-seller-obligations", "date": "2026"},
-        {"url": "https://www.kuaxintong.com/newsdetail/5751.html", "date": "2026"}
+        {
+          "url": "https://www.verpackungsregister.org/en/",
+          "date": "2026"
+        },
+        {
+          "url": "https://eprgermanyrep.com/lucid-registration/",
+          "date": "2026-11-06"
+        },
+        {
+          "url": "https://rysagency.com/blog/e-commerce/ppwr-online-selling-seller-obligations",
+          "date": "2026"
+        },
+        {
+          "url": "https://www.kuaxintong.com/newsdetail/5751.html",
+          "date": "2026"
+        }
       ],
       "verified_at": "2026-12-07"
     },
@@ -42,7 +79,9 @@
       "registry_url": "https://www.ademe.fr/",
       "trigger": "第一件包裹即触发义务，没有最低投放量。自 2022-01 起亚马逊会代付生态贡献费并从卖家账户扣回。",
       "authorized_rep": "自 2026-07-10 起（Loi n° 2026-602），未在法国设立的生产者所有 EPR 流均须指定法国境内 mandataire。",
-      "official_fees": ["官方注册本身不收费"],
+      "official_fees": [
+        "官方注册本身不收费"
+      ],
       "scheme_fees": [
         "Citeo 2026 按材质计（欧分/公斤）：玻璃 2.01、钢 6.49、铝 24.34、纸与纸板 25.81",
         "年包装投放量不超过 10,000 CSU 的企业适用统一固定费率 €110/年",
@@ -53,22 +92,53 @@
         "标志高度不小于 6mm；10–20 cm² 的包装可把分类说明移到说明书；小于 10 cm² 可用其他媒介提供",
         "玻璃饮料瓶豁免"
       ],
-      "deadlines": ["按年度申报；新注册首年按注册日至 12 月 31 日的期间申报"],
+      "deadlines": [
+        "按年度申报；新注册首年按注册日至 12 月 31 日的期间申报"
+      ],
       "penalties": [
         "最高 €30,000",
         "另可按每件或每吨计：个人 €1,500、公司 €7,500",
         "Triman 违规 3,000 / 15,000 欧元"
       ],
       "agency_quotes": [
-        {"provider": "市场行情（跨信通）", "price": "法国授权代表年费约 800–1,400 元", "unit": "每年", "source_url": "https://www.kuaxintong.com/", "source_type": "二手", "verified_at": "2026-12-07"},
-        {"provider": "AuditREP", "price": "按规模报价（未公开具体金额）", "unit": "每年", "source_url": "https://auditrep.fr/blog/epr-france-cost-budget-guide-foreign-companies-2026", "source_type": "一手", "verified_at": "2026-12-07"}
+        {
+          "provider": "市场行情（跨信通）",
+          "price": "法国授权代表年费约 800–1,400 元",
+          "unit": "每年",
+          "source_url": "https://www.kuaxintong.com/",
+          "source_type": "二手",
+          "verified_at": "2026-12-07"
+        },
+        {
+          "provider": "AuditREP",
+          "price": "按规模报价（未公开具体金额）",
+          "unit": "每年",
+          "source_url": "https://auditrep.fr/blog/epr-france-cost-budget-guide-foreign-companies-2026",
+          "source_type": "一手",
+          "verified_at": "2026-12-07"
+        }
       ],
-      "notes": ["费用分两块：授权代表服务费（固定）与生态贡献费（按投放量与材质，由生态组织直接开票）。", "义务是加入认可生态组织并取得 ADEME 唯一识别号，不一定非选 Citeo。"],
+      "notes": [
+        "费用分两块：授权代表服务费（固定）与生态贡献费（按投放量与材质，由生态组织直接开票）。",
+        "义务是加入认可生态组织并取得 ADEME 唯一识别号，不一定非选 Citeo。"
+      ],
       "sources": [
-        {"url": "https://auditrep.fr/blog/epr-france-eco-contributions-explained-what-you-actually-pay", "date": "2026"},
-        {"url": "https://www.copagomarket.com/blog/triman-logo-france-citeo-registration", "date": "2026-09"},
-        {"url": "https://sellerguardrails.com/packaging-epr/epr-envases-francia-citeo", "date": "2026-07"},
-        {"url": "https://www.kuaxintong.com/", "date": "2026-12-01"}
+        {
+          "url": "https://auditrep.fr/blog/epr-france-eco-contributions-explained-what-you-actually-pay",
+          "date": "2026"
+        },
+        {
+          "url": "https://www.copagomarket.com/blog/triman-logo-france-citeo-registration",
+          "date": "2026-09"
+        },
+        {
+          "url": "https://sellerguardrails.com/packaging-epr/epr-envases-francia-citeo",
+          "date": "2026-07"
+        },
+        {
+          "url": "https://www.kuaxintong.com/",
+          "date": "2026-12-01"
+        }
       ],
       "verified_at": "2026-12-07"
     },
@@ -85,13 +155,19 @@
         "另有一次性 CONAI 会员费",
         "CAC 发票按 22% 计 VAT；会员费不属于 VAT 范围"
       ],
-      "scheme_fees": ["费率在 2026 年内于 7 月 1 日与 10 月 1 日两次上调"],
-      "labelling": ["意大利环境标签要求（按材质标注分类信息）"],
+      "scheme_fees": [
+        "费率在 2026 年内于 7 月 1 日与 10 月 1 日两次上调"
+      ],
+      "labelling": [
+        "意大利环境标签要求（按材质标注分类信息）"
+      ],
       "deadlines": [
         "多数小卖家按年度申报；按季度申报的截止日为 4 月 20 日、7 月 20 日、10 月 20 日、1 月 20 日",
         "记录（申报、发票、销售数据、包装规格）须保存至少 5 年"
       ],
-      "penalties": ["应加入 CONAI 而未加入，最高 €5,000 行政罚款"],
+      "penalties": [
+        "应加入 CONAI 而未加入，最高 €5,000 行政罚款"
+      ],
       "agency_quotes": [],
       "notes": [
         "CONAI 是伞状联盟，下设七个按材质划分的联盟，不是单一机构收单一费用。",
@@ -99,10 +175,22 @@
         "RENAP 不是包装注册号；现行包装路径使用 Codice Socio 与 Attestato di adesione。"
       ],
       "sources": [
-        {"url": "https://landmarkglobal.com/eu/en/news-insights/italian-packaging-erp-conai-registration-and-fees-guide/", "date": "2026"},
-        {"url": "https://complymarket.com/en/blogs/italy-packaging-epr", "date": "2026"},
-        {"url": "https://epritalia.com/", "date": "2026-08-14"},
-        {"url": "https://gramta.com/resources/epr-fees/italy", "date": "2026-08-24"}
+        {
+          "url": "https://landmarkglobal.com/eu/en/news-insights/italian-packaging-erp-conai-registration-and-fees-guide/",
+          "date": "2026"
+        },
+        {
+          "url": "https://complymarket.com/en/blogs/italy-packaging-epr",
+          "date": "2026"
+        },
+        {
+          "url": "https://epritalia.com/",
+          "date": "2026-08-14"
+        },
+        {
+          "url": "https://gramta.com/resources/epr-fees/italy",
+          "date": "2026-08-24"
+        }
       ],
       "verified_at": "2026-12-07"
     },
@@ -128,18 +216,51 @@
         "自 2025-01 起，RD 1055/2022 第 13 条要求所有在西班牙销售的包装标注废弃物分类图标：黄色=包装、蓝色=纸、绿色=玻璃、灰色=其他",
         "该要求同样适用于境外卖家发往西班牙消费者的包装"
       ],
-      "deadlines": ["年度申报截止 2 月 28 日与 3 月 31 日"],
-      "penalties": ["EPR 罚款最高可达 €1.75M，为欧盟最高区间之一"],
-      "agency_quotes": [
-        {"provider": "EPRSpain", "price": "€300 一次性设置 + €299/年（含年度申报）", "unit": "首年 + 年费；计划费用另计", "source_url": "https://eprspain.com/en/services/producer-registry", "source_type": "一手", "verified_at": "2026-12-07"},
-        {"provider": "EPRSpain", "price": "€299", "unit": "公司 NIF 申请准备服务（与 EPR 档案一并办理）", "source_url": "https://eprspain.com/en/services/producer-registry", "source_type": "一手", "verified_at": "2026-12-07"}
+      "deadlines": [
+        "年度申报截止 2 月 28 日与 3 月 31 日"
       ],
-      "notes": ["平台可能只承担自己加的包装（如 FBA 包装），卖家仍是生产者，对登记与申报负责。", "平台越来越多做的是执法：索要登记证明，无法提供有效 ENV 号就冻结商品。"],
+      "penalties": [
+        "EPR 罚款最高可达 €1.75M，为欧盟最高区间之一"
+      ],
+      "agency_quotes": [
+        {
+          "provider": "EPRSpain",
+          "price": "€300 一次性设置 + €299/年（含年度申报）",
+          "unit": "首年 + 年费；计划费用另计",
+          "source_url": "https://eprspain.com/en/services/producer-registry",
+          "source_type": "一手",
+          "verified_at": "2026-12-07"
+        },
+        {
+          "provider": "EPRSpain",
+          "price": "€299",
+          "unit": "公司 NIF 申请准备服务（与 EPR 档案一并办理）",
+          "source_url": "https://eprspain.com/en/services/producer-registry",
+          "source_type": "一手",
+          "verified_at": "2026-12-07"
+        }
+      ],
+      "notes": [
+        "平台可能只承担自己加的包装（如 FBA 包装），卖家仍是生产者，对登记与申报负责。",
+        "平台越来越多做的是执法：索要登记证明，无法提供有效 ENV 号就冻结商品。"
+      ],
       "sources": [
-        {"url": "https://sellerguardrails.com/packaging-epr/epr-envases-espana-rap", "date": "2026-07"},
-        {"url": "https://assuro.io/blog/epr-spain-ecoembes", "date": "2026"},
-        {"url": "https://packdeclare.com/blog/ecoembes-registration-spain", "date": "2026"},
-        {"url": "https://eprspain.com/en/services/producer-registry", "date": "2026"}
+        {
+          "url": "https://sellerguardrails.com/packaging-epr/epr-envases-espana-rap",
+          "date": "2026-07"
+        },
+        {
+          "url": "https://assuro.io/blog/epr-spain-ecoembes",
+          "date": "2026"
+        },
+        {
+          "url": "https://packdeclare.com/blog/ecoembes-registration-spain",
+          "date": "2026"
+        },
+        {
+          "url": "https://eprspain.com/en/services/producer-registry",
+          "date": "2026"
+        }
       ],
       "verified_at": "2026-12-07"
     },
@@ -151,11 +272,19 @@
       "registry_url": "https://bdo.mos.gov.pl/",
       "trigger": "向波兰销售实体商品，从第一件发货起即构成生产者，没有营业额测试，也没有宽限期。",
       "authorized_rep": "无波兰席位实体的年度报告由马佐夫舍省省长（Marszałek）受理。是否必须指定授权代表需按销售结构与 PPWR 条款评估。",
-      "official_fees": ["BDO 注册/年度费：微型企业 PLN 200，其他企业 PLN 800（2026）"],
-      "scheme_fees": ["回收组织费用为商业定价；另有法定产品费（opłata produktowa），按材质与回收缺口计"],
+      "official_fees": [
+        "BDO 注册/年度费：微型企业 PLN 200，其他企业 PLN 800（2026）"
+      ],
+      "scheme_fees": [
+        "回收组织费用为商业定价；另有法定产品费（opłata produktowa），按材质与回收缺口计"
+      ],
       "labelling": [],
-      "deadlines": ["2026 年度 BDO 报告与产品费一般截止 2027-03-15"],
-      "penalties": ["《废弃物法》第 194 条行政罚款"],
+      "deadlines": [
+        "2026 年度 BDO 报告与产品费一般截止 2027-03-15"
+      ],
+      "penalties": [
+        "《废弃物法》第 194 条行政罚款"
+      ],
       "agency_quotes": [],
       "notes": [
         "存在微量豁免机制：年投放不超过 1 Mg（1,000 kg）包装的企业可适用豁免，但需满足法定条件。",
@@ -163,11 +292,308 @@
         "Allegro 要求具有生产者身份的卖家提供各相关国家的 EPR 注册号。"
       ],
       "sources": [
-        {"url": "https://www.bin2green.com/?p=8763", "date": "2026-11"},
-        {"url": "https://complymarket.com/en/blogs/poland-packaging-epr", "date": "2026"},
-        {"url": "https://permitra.eu/en/bdo-registration-for-foreign-companies-selling-products-in-poland-2", "date": "2026-08"}
+        {
+          "url": "https://www.bin2green.com/?p=8763",
+          "date": "2026-11"
+        },
+        {
+          "url": "https://complymarket.com/en/blogs/poland-packaging-epr",
+          "date": "2026"
+        },
+        {
+          "url": "https://permitra.eu/en/bdo-registration-for-foreign-companies-selling-products-in-poland-2",
+          "date": "2026-08"
+        }
       ],
       "verified_at": "2026-12-07"
+    },
+    {
+      "slug": "netherlands",
+      "name_cn": "荷兰",
+      "name_en": "Netherlands",
+      "registry": "无单一门户：包装 Verpact；电子 Nationaal (W)EEE Register；电池、纺织品、一次性塑料、渔具 Rijkswaterstaat UPV；轮胎 RecyBEM；报废车辆 ARN",
+      "registry_url": "https://www.verpact.nl/",
+      "trigger": "向荷兰消费者销售带包装商品即构成生产者。标准包装适用 50,000 kg/年 的门槛：低于该量无需向 Verpact 付费，但仍须记录材质与重量。一次性塑料与押金包装没有门槛，第一件即需申报。",
+      "authorized_rep": "外国远程卖家在所有废弃物流上都须指定荷兰本地授权代表。",
+      "official_fees": [
+        "标准包装年投放低于 50,000 kg 时无需支付 Verpact 费用"
+      ],
+      "scheme_fees": [
+        "Verpact 按材质与重量计费（2026 费率见官方指南）"
+      ],
+      "labelling": [],
+      "deadlines": [
+        "适用严格的 6 周通知窗口",
+        "50,000 kg 门槛预计随 PPWR 统一注册簿在 2027/2028 年取消"
+      ],
+      "penalties": [],
+      "agency_quotes": [
+        {
+          "provider": "EPR Netherlands",
+          "price": "€399 首年 + €299 年续",
+          "unit": "Amazon Starter 档：仅通过亚马逊 EU 站点、单一法律实体、仅包装、年包装不超过 500 kg、无押金与一次性塑料包装、无历史期间",
+          "source_url": "https://eprnetherlands.com/en/pricing",
+          "source_type": "一手",
+          "verified_at": "2026-12-08"
+        },
+        {
+          "provider": "EUUK Compliance",
+          "price": "€390 起",
+          "unit": "每年每国每类别；每国另加 €150 设置费；计划费按成本转付",
+          "source_url": "https://www.euukcompliance.com/epr-registration-cost-amazon-sellers",
+          "source_type": "一手",
+          "verified_at": "2026-12-08"
+        }
+      ],
+      "notes": [
+        "荷兰没有统一的 EPR 门户，每个废弃物流对应不同机构，这是最容易搞错的地方。",
+        "PPWR 授权代表与税务代表、PRO 是不同角色，不能互相替代。"
+      ],
+      "sources": [
+        {
+          "url": "https://gramta.com/articles/epr-netherlands",
+          "date": "2026"
+        },
+        {
+          "url": "https://eprnetherlands.com/en/pricing",
+          "date": "2026-08-19"
+        },
+        {
+          "url": "https://www.euukcompliance.com/epr-registration-cost-amazon-sellers",
+          "date": "2026"
+        }
+      ],
+      "verified_at": "2026-12-08"
+    },
+    {
+      "slug": "belgium",
+      "name_cn": "比利时",
+      "name_en": "Belgium",
+      "registry": "家用包装 Fost Plus；商业与工业包装 Valipac；电池 Bebat；由 IVC/CIE 协调三个大区（OVAM、SPW、Brussels Environment）",
+      "registry_url": "https://www.fostplus.be/",
+      "trigger": "向比利时消费者销售带包装商品即构成生产者。Fost Plus 与 Valipac 的联合指引称，PPWR 框架下自 2026-08 起原有的 300 kg 最低量不再适用。",
+      "authorized_rep": "自 2026-08-12 起，外国生产者须指定在比利时设立并在 EPRiBEL 注册的授权代表。",
+      "official_fees": [
+        "一次性塑料垃圾税：自 2026-01-01 起征收，2026 年末预缴，首笔全额 2027-04-15 到期"
+      ],
+      "scheme_fees": [
+        "Fost Plus 2026 家用包装费率（欧元/公斤，不含 VAT）：玻璃 €0.1052、纸与纸板 €0.1503、钢 €0.1864",
+        "Fost Plus 2026 共发布 20 条按公斤计的费率，覆盖 7 类材质",
+        "商业与工业包装走 Valipac"
+      ],
+      "labelling": [],
+      "deadlines": [
+        "年度申报截止 2 月 28 日（2026 年投放量须在 2027-02-28 前申报）",
+        "发票须在 30 天内支付"
+      ],
+      "penalties": [],
+      "agency_quotes": [
+        {
+          "provider": "EPR Belgium",
+          "price": "€399 首年 + €299 年续",
+          "unit": "Amazon Starter 档：仅通过亚马逊 EU 站点、单一法律实体、仅包装、年包装不超过 500 kg",
+          "source_url": "https://eprbelgium.com/en/pricing",
+          "source_type": "一手",
+          "verified_at": "2026-12-08"
+        },
+        {
+          "provider": "EUUK Compliance",
+          "price": "€390 起",
+          "unit": "每年每国每类别；每国另加 €150 设置费",
+          "source_url": "https://www.euukcompliance.com/epr-registration-cost-amazon-sellers",
+          "source_type": "一手",
+          "verified_at": "2026-12-08"
+        }
+      ],
+      "notes": [
+        "比利时由三个大区各自立法监管，全国性计划（Fost Plus、Recupel、Bebat）的存在正是为了让卖家用一次会员满足三个大区的要求。",
+        "Fost Plus 已就一次性塑料垃圾税的条款提起挑战，宪法法院预计 2026-09 前后裁决。"
+      ],
+      "sources": [
+        {
+          "url": "https://complymarket.com/en/blogs/belgium-packaging-epr",
+          "date": "2026"
+        },
+        {
+          "url": "https://gramta.com/articles/epr-belgium",
+          "date": "2026"
+        },
+        {
+          "url": "https://eprbelgium.com/en/pricing",
+          "date": "2026-08-19"
+        }
+      ],
+      "verified_at": "2026-12-08"
+    },
+    {
+      "slug": "austria",
+      "name_cn": "奥地利",
+      "name_en": "Austria",
+      "registry": "EDM（电子数据管理系统）登记 + 认可回收体系（ARA、Interzero 等）",
+      "registry_url": "https://www.edm.gv.at/",
+      "trigger": "向奥地利投放包装即产生义务，覆盖销售包装、集合包装、运输包装、发货包装与服务包装。",
+      "authorized_rep": "境外企业须指定本地授权代表。奥地利的注册许可与回收体系是绑定的，不像德国 EAR 与 PRO 可以分开：必须同时配齐回收机构许可与本地代表才算完成合规。",
+      "official_fees": [
+        "EDM 登记（适用时）免费",
+        "政府登记本身无官费"
+      ],
+      "scheme_fees": [
+        "ARA 2026 费率（不含 VAT）：家用纸包装 €0.208/kg、家用塑料包装 €1.040/kg",
+        "ARA 最低费 €90/年，是全公司下限，不是按材质计",
+        "其他认可机构（如 Interzero）费率不同",
+        "家用包装总重低于 1,500 kg 时适用最低包装费",
+        "另有一次性塑料附加费与独立的饮料押金制度"
+      ],
+      "labelling": [],
+      "deadlines": [
+        "家用包装年度数据：次年 3 月 15 日前",
+        "EDM 年度直报：次年 3 月 31 日前",
+        "申报频率可为年度、季度或月度，取决于法定路径"
+      ],
+      "penalties": [],
+      "agency_quotes": [
+        {
+          "provider": "EPR Austria",
+          "price": "€399 首年 + €299 年续",
+          "unit": "Amazon Starter 档：仅包装、家用包装预计不超过 1,500 kg/年、年包装不超过 500 kg",
+          "source_url": "https://epraustria.com/en/pricing",
+          "source_type": "一手",
+          "verified_at": "2026-12-08"
+        }
+      ],
+      "notes": [
+        "费用由三块构成：本地授权代表年费 + 代理服务费 + PRO 回收环保费，回收费按投放重量浮动结算。",
+        "只注册不申报、不缴回收费，会被回收机构注销许可，平台随之下架商品。"
+      ],
+      "sources": [
+        {
+          "url": "https://complymarket.com/en/blogs/austria-packaging-epr-fees",
+          "date": "2026"
+        },
+        {
+          "url": "https://gramta.com/resources/epr-fees/austria",
+          "date": "2026-08-24"
+        },
+        {
+          "url": "https://www.kuaxintong.com/newsdetail/6861.html",
+          "date": "2026"
+        },
+        {
+          "url": "https://epraustria.com/en/pricing",
+          "date": "2026-08-18"
+        }
+      ],
+      "verified_at": "2026-12-08"
+    },
+    {
+      "slug": "czechia",
+      "name_cn": "捷克",
+      "name_en": "Czechia",
+      "registry": "EKO-KOM（包装，唯一授权集体合规机构）；电子 ASEKOL；电池 ECOBAT；主管机关为环境部",
+      "registry_url": "https://www.ekokom.cz/",
+      "trigger": "首次把包装投放捷克市场即承担回收与再生义务，含进口与跨境电商。注册期限为投放后 60 天内。",
+      "authorized_rep": "境外企业通过 EKO-KOM 路径时使用三方合同（EKO-KOM、代表、生产者），代表与生产者承担连带责任。",
+      "official_fees": [
+        "EKO-KOM 年合同费 CZK 1,600（不含 VAT）",
+        "独立履行义务者另需支付法定登记费与年度登记费，属政府收费，与 EKO-KOM 费用分开"
+      ],
+      "scheme_fees": [
+        "按重量按季度计费，包装类型对金额的影响远大于材质",
+        "硬塑料作为销售包装 CZK 15,839/吨；同样塑料作为运输或工业包装仅 CZK 830/吨"
+      ],
+      "labelling": [],
+      "deadlines": [
+        "EKO-KOM 参与者按季度申报，2026 年第四季度报告截止 2027-01-30",
+        "独立申报者 2026 年度信息截止 2027-02-15"
+      ],
+      "penalties": [],
+      "agency_quotes": [
+        {
+          "provider": "Eldris",
+          "price": "$445 起",
+          "unit": "每年每项注册，含年度申报与授权代表（法律要求时）",
+          "source_url": "https://epr.eldris.ai/epr-registration-czech-republic",
+          "source_type": "一手",
+          "verified_at": "2026-12-08"
+        },
+        {
+          "provider": "bin2green",
+          "price": "CZK 4,800",
+          "unit": "每年（不超过 1 吨），含授权代表与季度申报",
+          "source_url": "https://www.bin2green.com/pricing/",
+          "source_type": "一手",
+          "verified_at": "2026-12-06"
+        }
+      ],
+      "notes": [
+        "原国家豁免为「年包装低于 300 kg 且营业额低于 25,000,000 CZK」，两者都需满足且由企业自证。",
+        "但环境部 2026-10-19 的解释称，自 2026-08-12 起因 PPWR 适用，该国家豁免不再适用于 EPR 义务。"
+      ],
+      "sources": [
+        {
+          "url": "https://www.bin2green.com/?p=8710",
+          "date": "2026"
+        },
+        {
+          "url": "https://complymarket.com/en/blogs/czechia-packaging-epr-fees",
+          "date": "2026"
+        },
+        {
+          "url": "https://smbf.me/countries/czechia",
+          "date": "2026"
+        }
+      ],
+      "verified_at": "2026-12-08"
+    },
+    {
+      "slug": "sweden",
+      "name_cn": "瑞典",
+      "name_en": "Sweden",
+      "registry": "Naturvårdsverket 的生产者责任登记簿（Producentansvarsregistret）；认可 PRO 为 NPA 与 TMR",
+      "registry_url": "https://www.naturvardsverket.se/",
+      "trigger": "依据 Förordning (2022:1274)，自 2023-01-01 起生效，没有最低数量门槛。向瑞典消费者销售带包装商品即构成生产者。",
+      "authorized_rep": "自 2026-08-12 起，在其他欧盟国家设立的生产者须指定瑞典授权代表（auktoriserat ombud）。",
+      "official_fees": [
+        "监管费 1,250 SEK/生产者/年，低于 1 吨包装可豁免"
+      ],
+      "scheme_fees": [
+        "NPA 2026 家用包装费率：玻璃 2.80 SEK/kg、纸 6.67–9.65 SEK/kg、硬塑料 13.40–19.56 SEK/kg、铝 12.59 SEK/kg",
+        "PRO 费率按可回收性调节"
+      ],
+      "labelling": [],
+      "deadlines": [
+        "新生产者首份报告截止 2027-03-31，覆盖 2026-08-12 至 2026-12-31",
+        "年费低于 120,000 SEK 按季度申报（4 月 25 日、7 月 25 日、10 月 25 日、1 月 25 日）；超过则按月，次月 25 日"
+      ],
+      "penalties": [
+        "Naturvårdsverket 可发出指令；自 2024 年起可对延迟或缺失登记处以环境制裁费"
+      ],
+      "agency_quotes": [],
+      "notes": [
+        "登记是两步：向 Naturvårdsverket 登记，并加入认可 PRO。PRO 可代为提交登记，但登记义务仍在企业身上。",
+        "登记不能委托给平台。",
+        "Pant 押金返还制度（Returpack）独立于 EPR，不能替代包装 EPR 登记与缴费。",
+        "欧盟 omnibus 提案（2026-10-21 理事会立场）拟豁免欧盟境内生产者年投放低于 1 吨的情形至 2032 年，但尚未成为法律，且不适用于非欧盟卖家。"
+      ],
+      "sources": [
+        {
+          "url": "https://gramta.com/articles/epr-sweden",
+          "date": "2026"
+        },
+        {
+          "url": "https://epr-obligation.eu/sweden",
+          "date": "2026-10-27"
+        },
+        {
+          "url": "https://tarafex.com/epr-by-country/sweden",
+          "date": "2026-09-13"
+        },
+        {
+          "url": "https://packdeclare.com/blog/npa-sweden-packaging",
+          "date": "2026"
+        }
+      ],
+      "verified_at": "2026-12-08"
     }
   ]
 }

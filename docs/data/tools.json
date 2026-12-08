@@ -1,7 +1,7 @@
 {
   "meta": {
     "说明": "合规软件与免费工具比价。价格与功能均来自厂商公开页面，附核对日期。",
-    "核对基准日": "2026-12-07"
+    "核对基准日": "2026-12-08"
   },
   "tools": [
     {
@@ -419,6 +419,71 @@
       "url": "https://assuro.io/blog/epr-spain-ecoembes",
       "source_type": "一手",
       "verified_at": "2026-12-07"
+    },
+    {
+      "id": "tarafex",
+      "name": "Tarafex",
+      "category": "EPR 国别判定",
+      "price": "未公开",
+      "unit": "未核实",
+      "free_tier": "公开信息免费",
+      "scope": "按国给出登记机构、法律依据、授权代表要求与门槛，每条标注核对日期与开放问题；明确声明不代为登记",
+      "tiers": "未核实",
+      "url": "https://tarafex.com/epr-by-country/sweden",
+      "source_type": "一手",
+      "verified_at": "2026-12-08"
+    },
+    {
+      "id": "epr-obligation",
+      "name": "EU EPR Obligations",
+      "category": "EPR 国别规则",
+      "price": "未公开",
+      "unit": "未核实",
+      "free_tier": "公开",
+      "scope": "按国整理登记簿、授权代表义务与首份报告期限，附官方与法律来源",
+      "tiers": "未核实",
+      "url": "https://epr-obligation.eu/sweden",
+      "source_type": "一手",
+      "verified_at": "2026-12-08"
+    },
+    {
+      "id": "smbf",
+      "name": "SMBF 国别简报",
+      "category": "EPR 国别规则",
+      "price": "未公开",
+      "unit": "未核实",
+      "free_tier": "公开",
+      "scope": "27 个欧盟国家的包装 EPR 简报，说明谁申报、谁收款、证据是什么",
+      "tiers": "未核实",
+      "url": "https://smbf.me/countries/czechia",
+      "source_type": "一手",
+      "verified_at": "2026-12-08"
+    },
+    {
+      "id": "dutyscope",
+      "name": "DutyScope",
+      "category": "EPR 义务与成本",
+      "price": "免费判定 + 付费平台",
+      "unit": "未核实",
+      "free_tier": "免费义务判定",
+      "scope": "按国按流映射 EPR 义务，含成本估算、期限提醒、申报管理与文件存储；每个国家配置带最后复核日期",
+      "tiers": "未核实",
+      "url": "https://www.dutyscope.com/blog/epr-fees-country-comparison-2026",
+      "source_type": "一手",
+      "verified_at": "2026-12-08"
+    },
+    {
+      "id": "gramta-fees",
+      "name": "Gramta 国别费率库",
+      "category": "EPR 费率数据库",
+      "price": "免费查阅",
+      "unit": "免费",
+      "free_tier": "费率与来源公开",
+      "scope": "奥地利 119 条、意大利 75 条、瑞典 52 条费率记录（2026-08-24 更新），保留官方费率原文与生效期",
+      "tiers": "未核实",
+      "url": "https://gramta.com/resources/epr-fees/austria",
+      "source_type": "一手",
+      "verified_at": "2026-12-08"
     }
   ]
 }
